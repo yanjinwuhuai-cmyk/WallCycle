@@ -1,0 +1,14 @@
+build/
+built/
+.gradle/
+.idea/
+local.properties
+*.p12
+*.jks
+*.keystore
+*.pem
+*.key
+sign.local
+*.idsig
+*.apk
+!downloads/WallCycle-1.4.apk
